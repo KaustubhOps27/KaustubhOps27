@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · kaustubhops27</sub></p>
 <h1>Kaustubh-Ops</h1>
-<h2>Building AI Systems</h2>
+<h2>Frontend or full-stack engineer</h2>
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in NIT Tiruchirappalli</sub></p>
@@ -22,9 +22,9 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Building AI Systems· Jupyter Notebook · TypeScript · Python</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · TypeScript · Python</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>19 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>101 contributions · 30 active days</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>106 contributions · 31 active days</p></td>
 </tr>
 </table>
 
@@ -36,7 +36,7 @@
 <tr>
 <td width="25%" align="center"><strong>19</strong><br /><sub>Repositories</sub></td>
 <td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>101</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>106</strong><br /><sub>Contributions</sub></td>
 <td width="25%" align="center"><strong>17</strong><br /><sub>Followers</sub></td>
 </tr>
 </table>
