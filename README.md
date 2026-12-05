@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · TypeScript · Python</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Building AI Systems· Jupyter Notebook · TypeScript · Python</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>19 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>101 contributions · 30 active days</p></td>
 </tr>
