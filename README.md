@@ -44,5 +44,3 @@
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
 </p>
-
-<p align="center"><sub>Layout based on a <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">GitSkins template</a> by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a></sub></p>
