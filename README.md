@@ -74,4 +74,3 @@
   <a href="mailto:114125072@nitt.edu"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" /></a>
 </p>
 
-<p align="center"><sub>Layout based on a <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">GitSkins template</a> by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a></sub></p>
