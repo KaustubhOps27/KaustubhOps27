@@ -20,9 +20,6 @@
   <img src="https://streak-stats.demolab.com/?user=KaustubhOps27&theme=nightowl&hide_border=true" alt="GitHub Streak" />
 </p>
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=KaustubhOps27&theme=github-dark&mode=dark" alt="GitHub Stats" />
-</p>
-<p align="center">
   <img height="280" src="https://www.gitskins.com/api/section/heatmap?username=KaustubhOps27&theme=github-dark&mode=dark" alt="Activity Graph" />
 </p>
 
