@@ -1,115 +1,48 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30" width="30"> I'm Kaustubh</h1>
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · kaustubhops27</sub></p>
-<h1>Kaustubh-Ops</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in NIT Tiruchirappalli</sub></p>
-<p><a href="https://github.com/kaustubhops27">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/247015592?u=d38b605e6bb3a60df1cfe7b4429bf062906564f1&amp;v=4" width="180" alt="Kaustubh-Ops GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<h2>What teams can evaluate quickly</h2>
+## 📌 About Me
+- 💡 I'm at NIT Tiruchirappalli, building AI automation and software projects with Python, TypeScript and n8n.
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · TypeScript · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>19 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>106 contributions · 31 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Building useful software and sharing the work in public.</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>19</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>106</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>17</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
+## 📊 GitHub Stats & Trophies
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kaustubhops27"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=kaustubhops27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247015592%3Fu%3Dd38b605e6bb3a60df1cfe7b4429bf062906564f1%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=kaustubhops27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247015592%3Fu%3Dd38b605e6bb3a60df1cfe7b4429bf062906564f1%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Kaustubh-Ops GitHub proof metrics" />
-</picture></a>
+  <img src="https://streak-stats.demolab.com/?user=KaustubhOps27&theme=nightowl&hide_border=true" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=KaustubhOps27&theme=github-dark&mode=dark" alt="GitHub Stats" />
+</p>
+<p align="center">
+  <img height="280" src="https://www.gitskins.com/api/section/heatmap?username=KaustubhOps27&theme=github-dark&mode=dark" alt="Activity Graph" />
 </p>
 
-<h2>Selected work</h2>
+## 🚀 Selected Projects
+- [billsense-invoice-agent](https://github.com/KaustubhOps27/billsense-invoice-agent): Local AI invoice processing with n8n, Streamlit and Ollama.
+- [ai-news-digest-n8n](https://github.com/KaustubhOps27/ai-news-digest-n8n): News aggregation and AI summaries delivered as a daily email.
+- [sec-financial-filings](https://github.com/KaustubhOps27/sec-financial-filings): SEC 10-K filing classification using NLP, ML and FastAPI.
+- [fedex-care-automation](https://github.com/KaustubhOps27/fedex-care-automation): Case assignment, SLA monitoring and escalation with n8n.
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=kaustubhops27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247015592%3Fu%3Dd38b605e6bb3a60df1cfe7b4429bf062906564f1%26v%3D4&repos=kaustubhops27%2Fbillsense-invoice-agent%2Ckaustubhops27%2Fai-news-digest-n8n%2Ckaustubhops27%2Fsec-financial-filings%2Ckaustubhops27%2Ffedex-care-automation&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=kaustubhops27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247015592%3Fu%3Dd38b605e6bb3a60df1cfe7b4429bf062906564f1%26v%3D4&repos=kaustubhops27%2Fbillsense-invoice-agent%2Ckaustubhops27%2Fai-news-digest-n8n%2Ckaustubhops27%2Fsec-financial-filings%2Ckaustubhops27%2Ffedex-care-automation&v=recruiter-projects-1&mode=dark" width="100%" alt="Kaustubh-Ops selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/KaustubhOps27/billsense-invoice-agent">billsense-invoice-agent</a></h3>
-<p>A local AI invoice processing pipeline using n8n, Streamlit, and Ollama.</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/KaustubhOps27/billsense-invoice-agent">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+## 🛠️ Languages & Tools
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/KaustubhOps27/ai-news-digest-n8n">ai-news-digest-n8n</a></h3><p>An automated news aggregation and AI summarization workflow built with n8n and OpenAI that delivers a clean daily news digest via email.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/KaustubhOps27/sec-financial-filings">sec-financial-filings</a></h3><p>E-Cell Task 1 - SEC 10-K Financial Filing Intelligence &amp; Classification System using NLP, ML and FastAPI.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/KaustubhOps27/fedex-care-automation">fedex-care-automation</a></h3><p>End-to-end case assignment, SLA monitoring, and escalation system built using n8n, Google Sheets, and email automation.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
+### Languages
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=kaustubhops27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247015592%3Fu%3Dd38b605e6bb3a60df1cfe7b4429bf062906564f1%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=kaustubhops27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247015592%3Fu%3Dd38b605e6bb3a60df1cfe7b4429bf062906564f1%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Kaustubh-Ops technology stack" />
-</picture>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" />
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>78% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>14% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>7% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>0% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>0% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
+### Frameworks & Tools
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=kaustubhops27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247015592%3Fu%3Dd38b605e6bb3a60df1cfe7b4429bf062906564f1%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=kaustubhops27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247015592%3Fu%3Dd38b605e6bb3a60df1cfe7b4429bf062906564f1%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Kaustubh-Ops contribution activity" />
-</picture>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" alt="Streamlit" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="48" height="48" />
 </p>
 
-<hr />
+### Automation & AI
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+</p>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/kaustubhops27">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>Kaustubh-Ops · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kaustubhops27">GitSkins</a></sub></p>
+<p align="center"><sub>Layout based on a <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">GitSkins template</a> by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a></sub></p>
